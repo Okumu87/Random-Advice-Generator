@@ -1,0 +1,51 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.advice-card {
+  max-width: 400px;
+  margin: 3rem auto;
+  padding: 2rem;
+  background-color: #1e293b;
+  color: #f8fafc;
+  border-radius: 12px;
+  text-align: center;
+  font-family: system-ui, sans-serif;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.advice-id {
+  color: #38bdf8;
+  font-size: 0.8rem;
+  letter-spacing: 2px;
+  font-weight: 700;
+}
+
+.advice-text {
+  font-size: 1.25rem;
+  margin: 1.5rem 0;
+  min-height: 80px; /* Prevents layout jump while loading */
+  line-height: 1.5;
+}
+
+#fetch-btn {
+  background-color: #38bdf8;
+  color: #0f172a;
+  border: none;
+  padding: 12px 24px;
+  font-weight: bold;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: transform 0.1s ease, background-color 0.2s ease;
+}
+
+#fetch-btn:hover {
+  background-color: #7dd3fc;
+}
+
+#fetch-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
